@@ -20,7 +20,7 @@ Each project has its own main class. To run a specific activity:
 
 **Name:** Porteza, Moris L.
 
-**Program:** BSCS-2D
+**Program & Section:** BSCS-2D
 
 **Course:** DCIT 50 – Object-Oriented Programming
 
